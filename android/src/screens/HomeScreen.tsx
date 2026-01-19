@@ -10,8 +10,6 @@ import {
   Platform
 } from 'react-native';
 
-import { NativeStackScreenProps } from '@react-navigation/native-stack';
-import { RootStackParamList } from '../navigation/RootStackParamList';
 import { getWeatherByCity, getWeatherByCoordinates } from '../api/weatherApi';
 import { WeatherResponse } from '../types/weather';
 import Geolocation from 'react-native-geolocation-service';
@@ -19,9 +17,7 @@ import Loader from '../components/Loader';
 import WeatherCard from '../components/WeatherCard';
 import Colors from '../constants/colors';
 
-type Props = NativeStackScreenProps<RootStackParamList, 'Home'>;
-
-const HomeScreen = ({ navigation }: Props) => {
+const HomeScreen = () => {
   const [city, setCity] = useState('');
   const [weather, setWeather] = useState<WeatherResponse | null>(null);
   const [loading, setLoading] = useState(false);

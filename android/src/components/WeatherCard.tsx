@@ -34,19 +34,12 @@ const WeatherCard = ({ weather }: Props) => {
     <View style={[styles.container, getBackgroundStyle()]}>
       <View style={[styles.card, getCardStyle()]}>
 
-        {/* City */}
+
         <Text style={styles.city}>{weather.name}</Text>
-
-        {/* Weather Icon */}
         <Image source={{ uri: iconUrl }} style={styles.icon} />
-
-        {/* Temperature */}
         <Text style={styles.temp}>{Math.round(weather.main.temp)}°C</Text>
-
-        {/* Condition */}
         <Text style={styles.condition}>{weather.weather[0].main}</Text>
 
-        {/* Extra Info */}
         <View style={styles.row}>
           <View style={styles.infoBox}>
             <Text style={styles.infoLabel}>Humidity</Text>
